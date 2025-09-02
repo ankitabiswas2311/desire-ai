@@ -1,0 +1,66 @@
+<div class="app-container">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <button class="new-campaign">+ New Campaign</button>
+    <nav>
+      <ul>
+        <li>Dashboard</li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main Area -->
+  <div class="main-area">
+    <!-- Top Navigation Tabs -->
+    <div class="top-nav">
+      <div class="tab active">Campaign Details</div>
+      <div class="tab">Select Theme</div>
+      <div class="tab">Select Assets</div>
+      <div class="tab">Automation</div>
+      <div class="tab">Asset Details</div>
+      <div class="tab">Automation Source</div>
+    </div>
+
+    <!-- Workspace -->
+    <div class="workspace">
+      <!-- Left Panel -->
+      <div class="left-panel">
+        <div class="form-group">
+          <label for="campaignName">Campaign Name</label>
+          <input type="text" id="campaignName" placeholder="Enter campaign name" />
+        </div>
+
+        <div class="form-group">
+          <label for="campaignDesc">Campaign Description</label>
+          <textarea id="campaignDesc" placeholder="Enter campaign description"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="fromDate">From Date</label>
+          <input type="date" id="fromDate" />
+        </div>
+
+        <div class="form-group">
+          <label for="toDate">To Date</label>
+          <input type="date" id="toDate" />
+        </div>
+
+        <button class="save-btn">Save</button>
+      </div>
+
+      <!-- Right Panel (Preview Area) -->
+      <div class="right-panel">
+        <div class="preview">
+          <img src="https://cdn-icons-png.flaticon.com/512/6134/6134346.png" alt="Placeholder" />
+          <p>Nothing to Show...</p>
+          <span>Add all the descriptions and click next below</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <div class="bottom-nav">
+      <button class="next-btn">Next →</button>
+    </div>
+  </div>
+</div>

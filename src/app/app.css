@@ -1,0 +1,10 @@
+:host {
+  display: block;
+  height: 100vh;       /* full screen height */
+  background: #f9f9f9; /* light gray workspace background */
+}
+
+.app-shell {
+  display: flex;
+  height: 100%;        /* full height */
+}

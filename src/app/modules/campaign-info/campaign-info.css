@@ -1,0 +1,171 @@
+/* Container */
+.app-container {
+  display: flex;
+  height: 100vh;
+  font-family: inherit;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 80px;
+  background-color: #444;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.new-campaign {
+  background: #ec9514;
+  border: none;
+  color: white;
+  padding: 8px 10px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+}
+.new-campaign:hover {
+  background: #f59e0b;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+.sidebar li {
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+/* Main Area */
+.main-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Top Navigation Tabs */
+.top-nav {
+  display: flex;
+  background-color: #f8e6d8;
+  border-bottom: 1px solid #ddd;
+}
+.tab {
+  padding: 12px 18px;
+  font-size: 14px;
+  cursor: pointer;
+  color: #444;
+  flex: 1;
+  text-align: center;
+}
+.tab.active {
+  border-bottom: 3px solid #ec9514;
+  font-weight: 600;
+  color: #ec9514;
+}
+
+/* Workspace Split */
+.workspace {
+  display: flex;
+  flex: 1;
+}
+
+/* Left Panel */
+.left-panel {
+  width: 300px;
+  background: #fff;
+  padding: 15px;
+  border-right: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.left-panel label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #444;
+}
+
+.left-panel input,
+.left-panel textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.left-panel textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.save-btn {
+  background-color: #ec9514;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  color: #fff;
+  font-weight: 600;
+  font-size: 13px;
+  align-self: flex-start;
+}
+.save-btn:hover {
+  background-color: #f59e0b;
+}
+
+/* Right Panel (Preview) */
+.right-panel {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.preview {
+  text-align: center;
+  color: #999;
+}
+.preview img {
+  width: 80px;
+  opacity: 0.6;
+  margin-bottom: 10px;
+}
+.preview p {
+  font-weight: 600;
+}
+.preview span {
+  font-size: 13px;
+  color: #ec9514;
+}
+
+/* Bottom Navigation */
+.bottom-nav {
+  padding: 10px 20px;
+  background: #f8e6d8;
+  border-top: 1px solid #ddd;
+  display: flex;
+  justify-content: flex-end;
+}
+.next-btn {
+  background-color: #ec9514;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  color: #fff;
+  font-weight: 600;
+}
+.next-btn:hover {
+  background-color: #f59e0b;
+}

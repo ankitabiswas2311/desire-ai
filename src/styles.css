@@ -1,0 +1,6 @@
+/* Apply Poppins font globally */
+body, html {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
